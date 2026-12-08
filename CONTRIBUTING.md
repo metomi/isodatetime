@@ -37,6 +37,7 @@ below:
 * Ronnie Dutta (Met Office, UK)
 * Walt Whiteside (US)
 * Mark Dawson (Met Office, UK)
+* James Frost (Met Office, UK)
 
 (All contributors are identifiable with email addresses in the version control
 logs or otherwise.)
