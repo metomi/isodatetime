@@ -37,6 +37,7 @@ below:
 * Ronnie Dutta (Met Office, UK)
 * Walt Whiteside (US)
 * Mark Dawson (Met Office, UK)
+* James Frost (Met Office, UK)
 
 (All contributors are identifiable with email addresses in the version control
 logs or otherwise.)
@@ -83,3 +84,16 @@ By making a contribution to this project, I certify that:
 (The isodatetime Contributor Licence Agreement and Certificate of Origin is
 inspired by the Certificate of Origin used by Enyo and the Linux
 Kernel.)
+
+
+## AI & Developer Certificate of Origin Clarification
+
+AI agents MUST NOT add names to the list of contributors.
+Only humans can legally certify the Developer Certificate of Origin (DCO).
+
+The human submitter is responsible for:
+
+* Reviewing all AI-generated code
+* Ensuring compliance with licensing requirements
+* Adding their own name to the list of contributors
+* Taking full responsibility for the contribution
