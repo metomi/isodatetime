@@ -18,7 +18,7 @@ jobs:
     steps:
 
     - name: Sanitise workflow inputs # Should be 1st step
-      uses: cylc/release-actions/stage-1/sanitize-inputs@v1
+      uses: cylc/release-actions/stage-1/sanitize-inputs@v2
 
     - name: Checkout repo
       uses: actions/checkout@v7
@@ -31,25 +31,25 @@ jobs:
         python-version: '3.x'
 
     - name: Create & checkout PR branch
-      uses: cylc/release-actions/stage-1/checkout-pr-branch@v1
+      uses: cylc/release-actions/stage-1/checkout-pr-branch@v2
 
     - name: Set the package version
-      uses: cylc/release-actions/stage-1/set-python-package-version@v1
+      uses: cylc/release-actions/stage-1/set-python-package-version@v2
       with:
         init-file: 'metomi/isodatetime/__init__.py'
         pypi-package-name: 'metomi-isodatetime'
 
     - name: Update "released on" date in changelog
       continue-on-error: true
-      uses: cylc/release-actions/stage-1/update-changelog-release-date@v1
+      uses: cylc/release-actions/stage-1/update-changelog-release-date@v2
       with:
         changelog-file: 'CHANGES.md'
 
     - name: Test the build
-      uses: cylc/release-actions/build-python-package@v1
+      uses: cylc/release-actions/build-python-package@v2
 
     - name: Create pull request
-      uses: cylc/release-actions/stage-1/create-release-pr@v1
+      uses: cylc/release-actions/stage-1/create-release-pr@v2
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       with:
